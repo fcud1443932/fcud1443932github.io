@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘星空運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ 神秘星空運勢占卜 ✨</h1>
+            <p>探索宇宙的指引，揭開你今日的運勢面紗</p>
+        </header>
+
+        <main>
+            <!-- 占卜首頁/按鈕區 -->
+            <div id="start-screen" class="screen active">
+                <div class="crystal-ball" id="draw-btn" role="button" tabindex="0">
+                    <div class="glow"></div>
+                    <span>點擊占卜</span>
+                </div>
+            </div>
+
+            <!-- 載入/等待畫面 -->
+            <div id="loading-screen" class="screen">
+                <div class="loader">
+                    <div class="star">🌟</div>
+                    <div class="star">🌟</div>
+                    <div class="star">🌟</div>
+                </div>
+                <p>正在連結宇宙能量...</p>
+            </div>
+
+            <!-- 結果顯示區 -->
+            <div id="result-screen" class="screen glass-card">
+                <h2 id="fortune-type">大吉</h2>
+                
+                <div class="fortune-details">
+                    <div class="fortune-item">
+                        <h3>💼 工作</h3>
+                        <p id="fortune-work">...</p>
+                    </div>
+                    <div class="fortune-item">
+                        <h3>📚 學業</h3>
+                        <p id="fortune-study">...</p>
+                    </div>
+                    <div class="fortune-item">
+                        <h3>❤️ 愛情</h3>
+                        <p id="fortune-love">...</p>
+                    </div>
+                    <div class="fortune-item">
+                        <h3>💰 金錢</h3>
+                        <p id="fortune-money">...</p>
+                    </div>
+                </div>
+
+                <div class="closing-remark">
+                    <p id="fortune-closing">一句有趣的結語</p>
+                </div>
+
+                <button id="retry-btn" class="magic-btn">再占卜一次 🔮</button>
+            </div>
+        </main>
+        
+        <!-- Interactive background canvas -->
+        <canvas id="bg-canvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
